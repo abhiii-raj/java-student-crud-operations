@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "d:\\JavaProjects\\mysql-connector-j-9.4.0.jar"
+        ],
+        "exclude": [
+            "lib/mysql-connector-j-9.4.0.jar"
+        ]
+    }
+}
